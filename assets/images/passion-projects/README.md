@@ -1,0 +1,63 @@
+# Passion project photos
+
+These woodworking / meat-grinder photos are referenced by `passion-projects.html` but were never included in the Weebly export.
+Drop the original files here with these exact names (`*_orig.jpg` = full-size version opened on click):
+
+- img-20200714-165853.jpg
+- img-20200715-115108.jpg
+- img-20200715-143124.jpg
+- img-20200716-101501.jpg
+- img-20200716-155927.jpg
+- img-20200716-155927_orig.jpg
+- img-20200721-102857.jpg
+- img-20200721-121337.jpg
+- img-20200724-145631.jpg
+- img-20200724-145640.jpg
+- img-20200726-200107.jpg
+- img-20200802-102914.jpg
+- img-20200814-101511.jpg
+- img-20200814-101511_orig.jpg
+- img-20200814-150635.jpg
+- img-20200814-150635_orig.jpg
+- img-20200814-150821.jpg
+- img-20200814-150821_orig.jpg
+- img-20200814-150840.jpg
+- img-20200814-150840_orig.jpg
+- img-20200818-114503.jpg
+- img-20200818-114503_orig.jpg
+- img-20200818-171956.jpg
+- img-20200818-171956_orig.jpg
+- img-20200819-154852.jpg
+- img-20200819-154852_orig.jpg
+- img-20200820-130400.jpg
+- img-20200820-130400_orig.jpg
+- img-20200821-145048.jpg
+- img-20200821-145048_orig.jpg
+- img-20200822-134759.jpg
+- img-20200822-134759_orig.jpg
+- img-20200824-120047.jpg
+- img-20200824-120047_orig.jpg
+- img-20200825-155311.jpg
+- img-20200825-155311_orig.jpg
+- img-20200828-162258.jpg
+- img-20200828-162258_orig.jpg
+- img-20200829-160058.jpg
+- img-20200829-160058_orig.jpg
+- img-20200829-160624.jpg
+- img-20200829-160624_orig.jpg
+- img-20200831-141544.jpg
+- img-20200831-141544_orig.jpg
+- img-20200831-141625.jpg
+- img-20200831-141625_orig.jpg
+- img-20200831-142034.jpg
+- img-20200831-142034_orig.jpg
+- img-20200902-121710.jpg
+- img-20200902-121710_orig.jpg
+- img-20200903-164833.jpg
+- img-20200903-164833_orig.jpg
+- img-20200918-190850.jpg
+- img-20200918-190850_orig.jpg
+- img-20200918-205342.jpg
+- img-20200918-205342_orig.jpg
+- img-9379.png
+- img-9382.jpg
