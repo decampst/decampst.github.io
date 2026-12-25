@@ -19,6 +19,7 @@ Stephen J. DeCamp, PhD, is an experimental physicist and biotech R&D scientist b
 - [Publications & Patents](https://www.stephenjdecamp.com/publications.html): Pending U.S. patent applications in cell sorting and bio-assay automation, plus peer-reviewed publications in *Nature*, *Science*, *Nature Materials*, *Nature Physics*, *Nature Communications*, *PRL*, *Soft Matter*, and *Biophysical Journal*.
 - [Research Portfolio](https://www.stephenjdecamp.com/research-portfolio.html): Index of academic research in bio-inspired active matter and cellular mechano-bioenergetics.
 - [Biomaterial & Cell Culture Lab Protocols](https://www.stephenjdecamp.com/lab-protocols.html): Downloadable experimental protocols from the Dogic Lab and Fredberg Lab (glass passivation, oil-water interfaces, tubulin purification/labeling, polyacrylamide traction microscopy gels, and MDCK cell culture).
+- [R&D Arcade](https://www.stephenjdecamp.com/arcade.html): A playful digital lab space for cutting-edge gamified science and engineering — featuring *Half Charge Hero* (8-bit active nematics & bioenergetics) and *Laminar Drift* (glassmorphic microfluidic image-based cell sorting).
 - [Contact](https://www.stephenjdecamp.com/contact.html): Email (`stephen.j.decamp@gmail.com`), location (Somerville, MA), LinkedIn, and Google Scholar.
 
 ## Scientific Explainers & Deep Dives

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laminar Drift | Microfluidic Image-Based Cell Sorting Game | Stephen J. DeCamp</title>
+  <meta name="description" content="Play Laminar Drift — a glassmorphic microfluidic cell sorting browser game. Phenotype flowing cells by shape, color, and interior structure and pulse the sort jet before the fork to hold your purity.">
+  <link rel="canonical" href="https://www.stephenjdecamp.com/laminar-drift.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:site_name" content="Stephen J. DeCamp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Laminar Drift — Microfluidic Cell Sorting Game">
+  <meta property="og:description" content="Low Reynolds Number. High Stakes. Phenotype cells on the fly and pulse the hydrodynamic sort jet before the microfluidic fork.">
+  <meta property="og:url" content="https://www.stephenjdecamp.com/laminar-drift.html">
+  <meta property="og:image" content="https://www.stephenjdecamp.com/assets/images/site/hero-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Laminar Drift — Microfluidic Cell Sorting Game">
+  <meta name="twitter:description" content="Low Reynolds Number. High Stakes. Phenotype cells on the fly and pulse the hydrodynamic sort jet before the microfluidic fork.">
+  <meta name="twitter:image" content="https://www.stephenjdecamp.com/assets/images/site/hero-banner.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/arcade.css">
+</head>
+<body class="laminar-page">
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="site-title">stephen j. decamp</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="arcade.html" class="active">R&amp;D Arcade</a></li>
+          <li><a href="research-portfolio.html">Research Portfolio</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="lab-protocols.html">Lab Protocols</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="arcade-back-bar">
+      <a href="arcade.html" class="arcade-back-link">&larr; All R&amp;D Arcade Games</a>
+    </div>
+
+    <div class="laminar-header">
+      <h1>Laminar Drift</h1>
+      <p class="laminar-subtitle"><strong>Low Reynolds Number. High Stakes.</strong> Fast flow, tight gates &mdash; pulse the hydrodynamic jet before the fork and hold your purity.</p>
+    </div>
+
+    <div class="laminar-console">
+      <div class="laminar-topbar">
+        <div class="laminar-brand">
+          <span class="laminar-status-dot" id="laminar-status-dot" title="Click to cycle optical illumination mode" aria-hidden="true"></span>
+          <span>PDMS Image Activated Cell Sorter</span>
+        </div>
+        <div class="laminar-controls-bar">
+          <button type="button" id="btn-ld-mute" class="laminar-btn is-active" aria-label="Toggle instrument sound effects">SFX: ON</button>
+          <button type="button" id="btn-ld-cv" class="laminar-btn is-active" aria-label="Toggle machine vision ROI overlay">CV: ON</button>
+          <button type="button" id="btn-ld-optics" class="laminar-btn" aria-label="Cycle optical microscopy illumination mode">OPTICS: GLASS</button>
+          <button type="button" id="btn-ld-pause" class="laminar-btn" aria-label="Pause or resume run">PAUSE</button>
+          <button type="button" id="btn-ld-restart" class="laminar-btn" aria-label="Restart sort run">RESTART</button>
+        </div>
+      </div>
+
+      <div class="laminar-viewport">
+        <canvas id="laminar-canvas" width="960" height="600" tabindex="0" aria-label="Laminar Drift microfluidic cell sorting canvas"></canvas>
+      </div>
+
+      <div class="laminar-footer-strip">
+        <div class="laminar-key-hints">
+          <span><kbd>Space</kbd> / <kbd>&darr;</kbd> Pulse Sort Jet</span>
+          <span><kbd>V</kbd> CV Overlay</span>
+          <span><kbd>F</kbd> Optical Mode</span>
+          <span><kbd>P</kbd> Pause</span>
+          <span><kbd>N</kbd> Mute</span>
+        </div>
+        <span>Real-time laminar flow &bull; Synthesized instrument audio</span>
+      </div>
+
+      <div class="laminar-touch-bar" aria-label="On-screen sort pulse control">
+        <button type="button" id="btn-ld-touch-pulse" class="laminar-pulse-btn" aria-label="Pulse hydrodynamic sort jet">Pulse Sort Jet</button>
+      </div>
+    </div>
+
+    <section style="border-bottom: none; padding-bottom: 0;">
+      <div class="laminar-info-grid">
+        <div class="laminar-card">
+          <h2>How to Sort</h2>
+          <p>Cells flow left-to-right down a laminar microfluidic channel toward a 2-way fork. Left alone, they drift into the upper <strong>WASTE</strong> outlet:</p>
+          <ul class="laminar-legend">
+            <li><span class="chip-swatch chip-swatch-green"></span><div><strong>Watch the Image Phenotype (Upper Right):</strong> Match all three traits &mdash; <em>Shape</em> (Round, Oval, Lobed, Star), <em>Stain Color</em>, and <em>Interior Structure</em> (Core, Dual Nuclei, Punctate Dots, or Hollow Ring).</div></li>
+            <li><span class="chip-swatch chip-swatch-jet"></span><div><strong>Pulse Before the Fork (<kbd>Space</kbd>):</strong> Fire the hydrodynamic side-jet as a target cell enters the sort zone to bend the streamlines and push it across the separatrix into the bottom <strong>SORT</strong> channel.</div></li>
+            <li><span class="chip-swatch chip-swatch-amber"></span><div><strong>Adapt to Gate Shifts:</strong> Every 10&ndash;20 seconds a chime signals a new <em>Image Phenotype</em> target while flow rate (<code>&mu;L/min</code>) and cluster frequency (<code>Events/sec</code>) ramp up continuously.</div></li>
+            <li><span class="chip-swatch chip-swatch-magenta"></span><div><strong>Hold Your QC Efficiency:</strong> Sorting wrong cells contaminates Purity and missing target cells drops Recovery. Stay above the 50% QC floor to keep the run alive!</div></li>
+            <li><span class="chip-swatch chip-swatch-bead"></span><div><strong>Special Events:</strong> Sort rare iridescent <em>10 &mu;m QC Calibration Beads</em> for a +5% QC boost, and send fused <em>Cell Doublets</em> straight to Waste!</div></li>
+          </ul>
+        </div>
+
+        <div class="laminar-card">
+          <h2>The Science Behind the Chip</h2>
+          <p><strong>Laminar Drift</strong> is inspired by my biotech R&amp;D work designing custom microfluidic instrumentation and <a href="publications.html">patent-pending image-based cell sorting systems</a>.</p>
+          <p>In <strong>Image-Activated Cell Sorting (IACS)</strong>, cells travel in smooth low-Reynolds-number laminar flow past a high-speed optical interrogation zone. Real-time machine vision extracts morphological and subcellular phenotypes&mdash;not just bulk fluorescence intensity&mdash;within milliseconds, triggering a localized microfluidic actuator right before a bifurcation to deflect only the desired cells into a collection channel.</p>
+          <p>At high throughput, the hardest physics challenge is <em>hydrodynamic coincidence</em>: when cells arrive in tight clusters, a poorly timed sort pulse can pull a neighboring off-target cell across the separatrix, trading off <strong>Purity</strong> against <strong>Yield</strong>.</p>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0;"><em>Tip: Try pressing <code>F</code> (or clicking <code>OPTICS</code>) to switch between Glass Brightfield, Dark-Field Fluorescence, and Phase-Contrast microscopy, and toggle <code>V</code> to inspect live machine-vision ROI bounding boxes and the lower-left cytometry gate scatter plot!</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">home</a> &bull; <a href="arcade.html">r&amp;d arcade</a> &bull; <a href="publications.html">publications &amp; patents</a></p>
+    <p style="margin-top: 0.5rem;">Stephen J. DeCamp</p>
+  </footer>
+
+  <script src="assets/js/laminar-drift.js"></script>
+</body>
+</html>
