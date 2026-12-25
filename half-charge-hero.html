@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Half Charge Hero | 8-Bit Active Nematics &amp; Bioenergetics Arcade | Stephen J. DeCamp</title>
+  <meta name="description" content="Play Half Charge Hero â€” a retro 8-bit browser arcade game blending active nematic +1/2 topological defects and cellular mechano-bioenergetics.">
+  <link rel="canonical" href="https://www.stephenjdecamp.com/half-charge-hero.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:site_name" content="Stephen J. DeCamp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Half Charge Hero â€” 8-Bit Active Nematics Arcade">
+  <meta property="og:description" content="Pilot a motile +1/2 nematic defect, chomp ATP fuel, trigger Kinesin Overdrive, and dodge -1/2 pair annihilation in this retro 8-bit physics arcade game.">
+  <meta property="og:url" content="https://www.stephenjdecamp.com/half-charge-hero.html">
+  <meta property="og:image" content="https://www.stephenjdecamp.com/assets/images/research-portfolio/active-nematics.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Half Charge Hero â€” 8-Bit Active Nematics Arcade">
+  <meta name="twitter:description" content="Pilot a motile +1/2 nematic defect, chomp ATP fuel, trigger Kinesin Overdrive, and dodge -1/2 pair annihilation in this retro 8-bit physics arcade game.">
+  <meta name="twitter:image" content="https://www.stephenjdecamp.com/assets/images/research-portfolio/active-nematics.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/half-charge-hero.css">
+</head>
+<body class="arcade-page">
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="site-title">stephen j. decamp</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="half-charge-hero.html" class="active">Arcade</a></li>
+          <li><a href="research-portfolio.html">Research Portfolio</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="lab-protocols.html">Lab Protocols</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="arcade-header">
+      <h1>Half Charge Hero</h1>
+      <p class="arcade-subtitle">An 8-bit active nematics &amp; bioenergetics arcade game &mdash; pilot a +1/2 defect, chomp ATP, and stay unjammed.</p>
+    </div>
+
+    <div class="arcade-cabinet">
+      <div class="cabinet-topbar">
+        <div class="cabinet-marquee">
+          <span class="cabinet-led" aria-hidden="true"></span>
+          <span>OIL-WATER INTERFACE CABINET // +1/2</span>
+        </div>
+        <div class="cabinet-controls-bar">
+          <button type="button" id="btn-mute" class="arcade-btn is-active" aria-label="Toggle sound effects">SFX: ON</button>
+          <button type="button" id="btn-scanlines" class="arcade-btn is-active" aria-label="Toggle CRT scanlines">CRT: ON</button>
+          <button type="button" id="btn-pause" class="arcade-btn" aria-label="Pause or resume game">PAUSE</button>
+          <button type="button" id="btn-restart" class="arcade-btn" aria-label="Restart game">RESTART</button>
+        </div>
+      </div>
+
+      <div id="crt-frame" class="crt-frame scanlines">
+        <canvas id="game-canvas" width="320" height="200" tabindex="0" aria-label="Half Charge Hero arcade game canvas"></canvas>
+      </div>
+
+      <div class="cabinet-footer-strip">
+        <div class="key-hints">
+          <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> Rotate</span>
+          <span><kbd>&uarr;</kbd> Thrust</span>
+          <span><kbd>&darr;</kbd> Brake</span>
+          <span><kbd>Space</kbd> Kinesin Overdrive</span>
+          <span><kbd>P</kbd> Pause</span>
+          <span><kbd>N</kbd> Mute</span>
+        </div>
+        <span>100% browser-native &bull; Web Audio 8-bit synth</span>
+      </div>
+
+      <!-- Touch Controls for Mobile / Tablet -->
+      <div class="touch-controls" aria-label="On-screen arcade controls">
+        <div class="touch-group">
+          <button type="button" id="pad-left" class="touch-pad-btn" aria-label="Rotate left">&larr;</button>
+          <button type="button" id="pad-right" class="touch-pad-btn" aria-label="Rotate right">&rarr;</button>
+        </div>
+        <div class="touch-group">
+          <button type="button" id="pad-thrust" class="touch-pad-btn btn-thrust" aria-label="Thrust">THRUST</button>
+          <button type="button" id="pad-glyco" class="touch-pad-btn btn-glyco" aria-label="Kinesin Overdrive">DRIVE</button>
+        </div>
+      </div>
+    </div>
+
+    <section style="border-bottom: none; padding-bottom: 0;">
+      <div class="arcade-info-grid">
+        <div class="arcade-card">
+          <h2>How to Play</h2>
+          <p>Thrust and glide across an active microtubule field with classic Asteroids momentum and wrap-around periodic boundaries:</p>
+          <ul class="legend-list">
+            <li><span class="swatch swatch-comet"></span><div><strong>You (+1/2 Comet):</strong> Keep moving by eating ATP pellets. Run out of ATP and you jam!</div></li>
+            <li><span class="swatch swatch-atp"></span><div><strong>ATP Pellets:</strong> Refill chemical fuel, charge your <em>Kinesin Overdrive</em> bar, and clear the wave to spark the next bend instability.</div></li>
+            <li><span class="swatch swatch-glucose"></span><div><strong>ATP Surge Orbs:</strong> Instant <em>Kinesin Overdrive</em> &mdash; accelerate sliding forces to smash jammed clusters and scatter -1/2 defects for combo points!</div></li>
+            <li><span class="swatch swatch-trefoil"></span><div><strong>-1/2 Trefoil Defects:</strong> Opposite topological charges attract and warp the local field! Avoid them normally, or chase them down during Overdrive.</div></li>
+            <li><span class="swatch swatch-jammed"></span><div><strong>Jammed Clusters:</strong> Solid barriers that bounce you back unless you blast through in Kinesin Overdrive.</div></li>
+            <li><span class="swatch swatch-rogue"></span><div><strong>Rogue +1/2 Defects:</strong> Same charges repel! Herd a rival +1/2 into a -1/2 trefoil to trigger a +500 self-annihilation bonus.</div></li>
+          </ul>
+        </div>
+
+        <div class="arcade-card">
+          <h2>The Science Behind the Pixels</h2>
+          <p><strong>Half Charge Hero</strong> mashes up two real biophysical research projects from my PhD and postdoctoral work:</p>
+          <p>In <a href="active-nematics.html">2D Active Nematics</a>, <a href="microtubules-and-kinesin-motors.html">microtubules and kinesin motors</a> fueled by <strong>ATP</strong> (and sustained in the lab by a <strong>PEP</strong> ATP-regeneration system and <strong>PEG</strong> depletion) form a living liquid crystal at an oil-water interface. Bend instabilities continuously nucleate pairs of motile <strong>+1/2</strong> comet defects and <strong>-1/2</strong> trefoil defects that warp the surrounding director field, attract, annihilate, and can even develop long-range orientational order (watch your live <code>S</code> meter!).</p>
+          <p>And when energy runs low or obstacles pile up, active materials and living tissues alike face the <a href="mechanobioenergetics.html">jamming-to-unjamming transition</a> &mdash; requiring a surge of mechanical power and bioenergetic fuel to break free and flow again.</p>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0;"><em>Psst &mdash; there are a few science and personal Easter eggs hidden in the cabinet (try a classic arcade code, tap the green cabinet LED 5 times on mobile, watch for ultra-rare bonus sprites, or press <code>M</code> on the title screen!).</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">home</a> &bull; <a href="research-portfolio.html">research portfolio</a></p>
+    <p style="margin-top: 0.5rem;">Stephen J. DeCamp</p>
+  </footer>
+
+  <script src="assets/js/half-charge-hero.js"></script>
+</body>
+</html>

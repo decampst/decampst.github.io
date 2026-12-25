@@ -371,3 +371,59 @@ footer {
   color: var(--text-muted);
   font-size: 0.9rem;
 }
+
+/* Retro Arcade Callout Banner (Research Pages) */
+.arcade-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #0f172a 0%, #17253b 100%);
+  border: 2px solid #2a3e5c;
+  border-left: 5px solid #38f2ff;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin: 2rem 0 0.5rem;
+  color: #e2e8f0;
+  text-align: left;
+}
+
+.arcade-callout h3 {
+  font-family: 'Courier New', monospace;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #38f2ff;
+  margin: 0 0 0.35rem;
+  letter-spacing: 0.06em;
+}
+
+.arcade-callout p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.93rem;
+  max-width: 620px;
+}
+
+.arcade-callout .btn-play {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: #38f2ff;
+  color: #0b1120 !important;
+  padding: 0.65rem 1.15rem;
+  border-radius: 6px;
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #178d9e;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.arcade-callout .btn-play:hover {
+  background: #7cf7ff;
+  transform: translateY(-1px);
+}
