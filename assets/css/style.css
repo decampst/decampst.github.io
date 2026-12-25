@@ -136,11 +136,59 @@ p {
   margin-bottom: 1rem;
 }
 
-.subtitle {
+.subtitle,
+h1.subtitle {
   font-size: 1.1rem;
+  font-weight: 400;
   font-style: italic;
   color: var(--text-muted);
   margin-bottom: 1.25rem;
+}
+
+.home-h1 {
+  margin-bottom: 0.3rem;
+}
+
+h2.section-h1 {
+  font-size: 1.95rem;
+  margin: 0 0 1rem;
+  color: var(--text-main);
+}
+
+.highlights-box {
+  background: var(--bg-alt);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 1.1rem 1.35rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.highlights-box h2 {
+  font-size: 1.05rem;
+  margin: 0 0 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+.highlights-box ul {
+  margin: 0 0 0 1.2rem;
+}
+
+.highlights-box li {
+  margin-bottom: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.highlights-box li:last-child {
+  margin-bottom: 0;
+}
+
+.protocol-desc {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
 }
 
 /* Grids */

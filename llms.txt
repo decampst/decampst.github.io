@@ -1,0 +1,40 @@
+# Stephen J. DeCamp, PhD
+
+> Senior Scientist at Generate:Biomedicines specializing in AI-driven laboratory automation, microfluidics, high-throughput screening, and interdisciplinary science & engineering R&D. Active STEM education leader and Board Member for CoLAB (High School STEM Career Collaboration) in Watertown, MA.
+
+## Professional Overview
+
+Stephen J. DeCamp, PhD, is an experimental physicist and biotech R&D scientist based in the Greater Boston area (Somerville, MA). His career bridges hardware engineering, optical instrumentation, computation/AI, and biology to build next-generation experimental platforms for therapeutic discovery.
+
+- **Current Role:** Senior Scientist, Prototyping Labs (Miniaturization) Team at [Generate:Biomedicines](https://generatebiomedicines.com/) (5+ years), developing custom microfluidic systems, high-throughput microarray screening platforms, automated imaging assays, and AI/machine-vision laboratory workflows for ML-driven protein therapeutics.
+- **Innovation & Patents:** Co-inventor on multiple pending U.S. patent applications assigned to Generate Biomedicines, Inc., covering image-based cell sorting systems and high-throughput bio-assay automation / microarray platforms.
+- **STEM Education & Mentorship:** Board Member at [CoLAB (High School STEM Career Collaboration)](https://sites.google.com/watertown.k12.ma.us/colab/home) in Watertown, MA — designing hands-on physics and biology lab modules, leading career exploration sessions, and mentoring Watertown High School students.
+- **Academic Background:**
+  - **Postdoctoral Research:** Harvard T.H. Chan School of Public Health (Jeffrey Fredberg Lab) — pioneered single-cell metabolic and mechanical imaging in collective epithelial cell migration ("mechano-bioenergetics").
+  - **PhD in Physics (Quantitative Biology attachment):** Brandeis University (Zvonimir Dogic Lab) — pioneered bio-inspired active matter systems using microtubules and kinesin motors, with publications in *Nature*, *Science*, *Nature Materials*, and *Physical Review Letters*.
+
+## Key Pages
+
+- [Home & Career Biography](https://www.stephenjdecamp.com/): Overview of biotech R&D innovation at Generate:Biomedicines, AI-driven assay automation, microfluidics, STEM mentorship with CoLAB, and academic background.
+- [Publications & Patents](https://www.stephenjdecamp.com/publications.html): Pending U.S. patent applications in cell sorting and bio-assay automation, plus peer-reviewed publications in *Nature*, *Science*, *Nature Materials*, *Nature Physics*, *Nature Communications*, *PRL*, *Soft Matter*, and *Biophysical Journal*.
+- [Research Portfolio](https://www.stephenjdecamp.com/research-portfolio.html): Index of academic research in bio-inspired active matter and cellular mechano-bioenergetics.
+- [Biomaterial & Cell Culture Lab Protocols](https://www.stephenjdecamp.com/lab-protocols.html): Downloadable experimental protocols from the Dogic Lab and Fredberg Lab (glass passivation, oil-water interfaces, tubulin purification/labeling, polyacrylamide traction microscopy gels, and MDCK cell culture).
+- [Contact](https://www.stephenjdecamp.com/contact.html): Email (`stephen.j.decamp@gmail.com`), location (Somerville, MA), LinkedIn, and Google Scholar.
+
+## Scientific Explainers & Deep Dives
+
+- [What is Active Matter?](https://www.stephenjdecamp.com/what-is-active-matter.html): Physics introduction to energy-consuming active systems from bird flocks and bacteria to synthetic colloids.
+- [Microtubules & Kinesin Motors](https://www.stephenjdecamp.com/microtubules-and-kinesin-motors.html): Building bio-inspired active materials from cytoskeletal filaments, motor clusters, and PEG depletion forces.
+- [Active Gels](https://www.stephenjdecamp.com/active-gels.html): Dynamics, spontaneous flows, and ATP-tunable transport in 3D microtubule-kinesin active networks.
+- [2D Active Nematic Liquid Crystals](https://www.stephenjdecamp.com/active-nematics.html): Oil-water interface confinement and +1/2 and -1/2 topological defect dynamics.
+- [Active Nematics in Emulsions and Vesicles](https://www.stephenjdecamp.com/active-emulsions-and-vesicles.html): Spherical topology, self-motile droplets, and defect oscillations in confined active nematics.
+- [Mechano-Bioenergetics](https://www.stephenjdecamp.com/mechanobioenergetics.html): How collective epithelial cell unjamming shifts cellular energy metabolism toward glycolysis.
+- [Complex Project Essay](https://www.stephenjdecamp.com/complex-project-essay.html): Reflections on designing single-cell metabolic and mechanical measurements of ATP expenditure during migration.
+- [Boston Soft Matter Socials (Archive)](https://www.stephenjdecamp.com/boston-soft-matter-legacy.html): History of the Greater Boston soft matter researcher community co-founded by Stephen J. DeCamp.
+
+## Verified External Profiles
+
+- **ORCID:** https://orcid.org/0000-0001-7002-7370
+- **Google Scholar:** https://scholar.google.com/citations?hl=en&user=yIpK-EsAAAAJ
+- **LinkedIn:** https://www.linkedin.com/in/stephenjdecamp
+- **Resume / CV (PDF):** https://www.stephenjdecamp.com/assets/documents/resume/Stephen-J-DeCamp-Resume-CV-2026.pdf

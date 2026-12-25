@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Microscope icon — Stephen J. DeCamp">
+  <rect width="64" height="64" rx="14" fill="#24678d"/>
+  <!-- Base -->
+  <path d="M16 53 H48" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Curved arm -->
+  <path d="M31 23 C45 23 48 39 39 48 L37 52" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Focus knob -->
+  <circle cx="42" cy="31" r="3.5" fill="#24678d" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- Optical tube, eyepiece, and objective lens -->
+  <g transform="rotate(22 28 23)">
+    <rect x="23.5" y="8.5" width="9" height="4.5" rx="1.8" fill="#ffffff"/>
+    <rect x="24.5" y="13.5" width="7" height="16.5" rx="1.5" fill="#ffffff"/>
+    <rect x="26" y="30.5" width="4" height="4" rx="1" fill="#ffffff"/>
+  </g>
+  <!-- Fluorescence slide accent & specimen stage -->
+  <rect x="20" y="37.8" width="7.5" height="2.2" rx="1" fill="#93d5ff"/>
+  <path d="M15 41.5 H33" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round"/>
+</svg>
